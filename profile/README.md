@@ -1,27 +1,7 @@
-<ins><p align="center"><img style="height:200px" src="https://oreziamc.fr/img/logo.png"></p>
-<p align="center"><img alt="Discord" src="https://img.shields.io/discord/778624251833221120?style=for-the-badge&logo=discord&logoColor=white&labelColor=6A7EC2&color=7389D8"> <img alt="Static Badge" src="https://img.shields.io/badge/minecraft-1.21.10-blue?style=for-the-badge&logo=codecrafters&logoColor=white&labelColor=6aae3a&color=5a381e"></p>
-<p  align="center"><img alt="Static Badge" src="https://img.shields.io/badge/semirp-2.9.2-blue?style=for-the-badge&logo=codecrafters&logoColor=white&labelColor=78b883&color=d9c0b1"></p>
-
 <p align="center"><b>Orezia</b> est un serveur <b>Semi-RP 1.21</b>, disponible sur <b>Java</b> et <b>Bedrock Edition</b> (PC/Console).</p>
 <p align="center">Evoluer, farmer, construire, commercer, explorer ! Venez écrire votre histoire sur Orezia !</p>
 
-<p align="center">Adresse du Semi-RP : <b>play.oreziamc.fr</b></p>
+<p align="center"><b>Orezia</b> a fermé ses portes le <b>30 novembre 2026</b>b>. Après 5 an d'existence, c’est la fin d’une belle aventure !</p>
 
----
-### **<ins><p align="center">Liens Utiles :</p>**
-
-<p align="center">• 🪶 Site internet : <a href="https://oreziamc.fr">https://oreziamc.fr</a><br>
-• ⚙️ Support (Discord) : <a href="https://discord.oreziamc.fr">https://discord.oreziamc.fr</a><br>
-• 💎 Boutique : <a href="https://boutique.oreziamc.fr">https://boutique.oreziamc.fr</a><br>
-• 📖 WikOrezia : <a href="https://wiki.oreziamc.fr">https://wiki.oreziamc.fr</a><br>
-• 🗺️ DynMap (Semi-RP) : <a href="https://map.oreziamc.fr">https://map.oreziamc.fr</a></p>
-
----
-### **<ins><p align="center">Nous rejoindre :</p>**
-
-<p align="center">• Sur Java Edition<br>
-<img style="width:430px" src="https://oreziamc.fr/img/connexion-java.png"></p>
-
-<p align="center">• Sur Bedrock Edition<br>
-<i>port par défaut, ne pas y toucher</i><br>
-<img style="width:430px" src="https://oreziamc.fr/img/connexion-bedrock.png"></p>
+<p align="center">Merci à tous d’avoir participé à vie du serveur, merci pour tous ces bons moments !
+Il est temps de commencer un nouveau chapitre et je vous invite à nous suivre sur Passionnacraft où nous continuerons d’essayer de vous faire vivre de chouettes rencontres ❤️</p>
